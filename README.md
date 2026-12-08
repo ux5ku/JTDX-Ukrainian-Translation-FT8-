@@ -4,6 +4,8 @@ Ukrainian translation for JTDX amateur radio software
 
 **Опис**
 JTDX Ukrainian Language Patcher автоматично встановлює українську локалізацію для JTDX.
+Протестовано на Win 10 64 bit.
+Програма JTDX 2.2.159 win64 improved. 
 
 **Репозиторій містить:**
 📦 jtdx-2.2.159-win64_improved.zip
